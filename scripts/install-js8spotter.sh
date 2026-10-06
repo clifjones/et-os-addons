@@ -10,7 +10,7 @@
 
 set -e
 
-VERSION="117"
+VERSION="120"
 ZIP_FILE="js8spotter-${VERSION}_src.zip"
 INSTALL_DIR="${SKEL}/apps/js8spotter-${VERSION}_src"
 LINK_PATH="${SKEL}/apps/js8spotter"
