@@ -8,9 +8,9 @@
 # Load env if this script executed individually
 [ -z "$ET_ENV_LOADED" ] && . $(dirname $(readlink -f $0))/env.sh
 
-set -e 
+set -e
 
-GRIDTRACKER2_DEB_DL="https://download2.gridtracker.org/GridTracker2-2.261117.7-amd64.deb"
+GRIDTRACKER2_DEB_DL="https://download2.gridtracker.org/GridTracker2-2.261224.1-amd64.deb"
 TMP_FILE="/tmp/gridtracker2-tmp.deb"
 
 function cleanup() {
@@ -47,5 +47,3 @@ fi
 
 cleanup
 et-log "Grid Tracker 2 install complete"
-
-
